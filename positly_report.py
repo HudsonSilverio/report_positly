@@ -213,7 +213,7 @@ def pedir_faixa_de_datas():
     """Lê 'mm/dd/aaaa - mm/dd/aaaa' e devolve (inicio 00:00:00, fim 23:59:59)."""
     titulo("PASSO 2 — PERÍODO ANALISADO")
     print("Informe a faixa de datas no formato:  mm/dd/aaaa - mm/dd/aaaa")
-    print("Exemplo: 12/01/2025 - 12/31/2025")
+    print("Exemplo: 12/01/2026 - 12/31/2026")
     while True:
         bruto = input("\nPeríodo: ").strip()
         partes = [p for p in re.split(r"\s*(?:-|—|–|até|a)\s*", bruto) if p]
